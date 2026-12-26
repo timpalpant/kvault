@@ -78,9 +78,18 @@ qt_add_executable(kvault
     src/app/traycontroller.h
 )
 
+# Qt scans QML imports so that a static Qt can link the plugins they need. With
+# a shared Qt they are loaded at runtime, and the scan only produces a warning
+# for every Kirigami plugin.
+set(kvault_import_scan "")
+if(QT6_IS_SHARED_LIBS_BUILD)
+    set(kvault_import_scan NO_IMPORT_SCAN)
+endif()
+
 qt_add_qml_module(kvault
     URI io.github.timpalpant.kvault
     VERSION 1.0
+    ${kvault_import_scan}
     SOURCES
         src/api/apiclient.cpp
         src/api/apiclient.h
