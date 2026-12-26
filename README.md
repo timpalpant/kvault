@@ -46,11 +46,12 @@ Deliberately not included, per the original brief: Send, import and export.
 
 ### Flatpak
 
-Download `kvault.flatpak` from the [latest release](https://github.com/timpalpant/kvault/releases),
+Download `kvault-x86_64.flatpak` or `kvault-aarch64.flatpak` (to match your
+machine) from the [latest release](https://github.com/timpalpant/kvault/releases),
 then:
 
 ```sh
-flatpak install --user kvault.flatpak
+flatpak install --user kvault-<architecture>.flatpak
 flatpak run io.github.timpalpant.kvault
 ```
 

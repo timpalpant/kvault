@@ -3,7 +3,7 @@
 # Five artifacts are published, plus a checksum for each:
 #   1. kvault-X.Y.Z.tar.gz         source bundle (pinned by the release PKGBUILD)
 #   2. kvault-X.Y.Z-*.pkg.tar.zst  Arch package, built with the release PKGBUILD
-#   3. kvault.flatpak              single-file Flatpak bundle
+#   3. kvault-<arch>.flatpak       single-file Flatpak bundle, per architecture
 #   4. kvault_*.deb                 Debian package
 #   5. kvault-*.rpm                 RPM package
 #
